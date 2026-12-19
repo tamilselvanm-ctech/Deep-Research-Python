@@ -306,7 +306,3 @@ def log(*args):
     print(*args)  # Enable all debug output
 ```
 
-
-## License
-
-This project is licensed under [MIT LICENSE](LICENSE).
